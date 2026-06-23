@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP3 - DevOps Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🚀 TP3 DevOps</h1>
+    <p>Landing page déployée via Docker + Jenkins sur AWS EC2</p>
+    <p class="meta">EFREI M1 DEV — Pipeline CI/CD opérationnel</p>
+    <div class="badge" id="build-info">build: <span id="version">v1</span></div>
+  </main>
+  <script>
+    document.getElementById("version").textContent = new Date().toISOString();
+  </script>
+</body>
+</html>
