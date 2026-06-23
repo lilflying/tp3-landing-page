@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         // Remplace par ton propre namespace DockerHub
-        IMAGE_NAME = "TON_USER_DOCKERHUB/tp3-landing-page"
+        IMAGE_NAME = "maberger38/tp3-landing-page"
         IMAGE_TAG  = "${env.BUILD_NUMBER}"
         CONTAINER_NAME = "tp3-landing-page"
         HOST_PORT = "80"
